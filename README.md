@@ -28,7 +28,7 @@ guarantee for all TeX.
 
 ## Exploratory testing
 
-The [2026-11-06 exploratory report](docs/exploratory-testing/2026-11-06-instantlatex.md) covers formula editing, share links, and embedded navigation.
+The [2026-12-05 exploratory report](docs/exploratory-testing/2026-12-05-instantlatex.md) covers formula editing, share links, and the live-preview size limit.
 
 ## Embedding and share links
 

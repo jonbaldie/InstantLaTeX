@@ -1,0 +1,1593 @@
+{
+  "started": "2026-12-05T02:13:07.303Z",
+  "finished": "2026-12-05T02:13:37.946Z",
+  "commit": "534b95236d21230861fb805a84044fc2f1938c2a",
+  "version": "2.0.1",
+  "node": "v26.13.1",
+  "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "port": 56371,
+  "profile": "/Users/jonathanbaldie/.fleet/events/scratch/7d6d2183c947b2c2e5db1bbb291feffd36b9cab6f0c99835819dc57696c86e1c/et.eLd6jb/chrome-profile",
+  "defaultFormula": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+  "steps": [
+    {
+      "journey": "compose",
+      "name": "open-default",
+      "ok": true,
+      "ms": 1104,
+      "detail": {
+        "href": "http://127.0.0.1:56371/index.html",
+        "hash": "",
+        "decoded": "",
+        "decodeError": null,
+        "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+        "selection": [
+          0,
+          0
+        ],
+        "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+        "previewClass": "",
+        "hasKatex": true,
+        "hasError": false,
+        "errorTitle": null,
+        "errorColor": null,
+        "snippetButtons": 0,
+        "tabs": 0,
+        "mathColor": "rgb(204, 204, 204)",
+        "outputBackground": "rgb(30, 30, 30)",
+        "outputColor": "rgb(204, 204, 204)",
+        "editor": {
+          "top": 93.609375,
+          "height": 531.625,
+          "width": 619.5
+        },
+        "output": {
+          "top": 113.609375,
+          "height": 191.625,
+          "width": 619.5
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "adHeight": 280,
+        "fallbackLink": false,
+        "fallbackHref": null,
+        "historyLength": 2
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "replace-with-circle-formula",
+      "ok": true,
+      "ms": 1036,
+      "detail": {
+        "selected": {
+          "method": "setSelectionRange-fallback",
+          "selection": [
+            0,
+            30,
+            30,
+            "fallback"
+          ]
+        },
+        "typeMs": 922,
+        "syncMs": 407,
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2",
+          "hash": "#A%3D%5Cpi%20r%5E2",
+          "decoded": "A=\\pi r^2",
+          "decodeError": null,
+          "value": "A=\\pi r^2",
+          "selection": [
+            9,
+            9
+          ],
+          "previewText": "A=πr2A=\\pi r^2A=πr2",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "autopair-parentheses",
+      "ok": true,
+      "ms": 785,
+      "detail": {
+        "afterOpen": {
+          "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2",
+          "hash": "#A%3D%5Cpi%20r%5E2",
+          "decoded": "A=\\pi r^2",
+          "decodeError": null,
+          "value": "A=\\pi r^2+()",
+          "selection": [
+            11,
+            11
+          ],
+          "previewText": "A=πr2A=\\pi r^2A=πr2",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "afterClose": {
+          "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2",
+          "hash": "#A%3D%5Cpi%20r%5E2",
+          "decoded": "A=\\pi r^2",
+          "decodeError": null,
+          "value": "A=\\pi r^2+(x)",
+          "selection": [
+            13,
+            13
+          ],
+          "previewText": "A=πr2A=\\pi r^2A=πr2",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "syncMs": 431,
+        "final": {
+          "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2%2B(x)",
+          "hash": "#A%3D%5Cpi%20r%5E2%2B(x)",
+          "decoded": "A=\\pi r^2+(x)",
+          "decodeError": null,
+          "value": "A=\\pi r^2+(x)",
+          "selection": [
+            13,
+            13
+          ],
+          "previewText": "A=πr2+(x)A=\\pi r^2+(x)A=πr2+(x)",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "correct-invalid-exponent",
+      "ok": true,
+      "ms": 1462,
+      "detail": {
+        "errorMs": 333,
+        "errored": {
+          "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2%2B(x)%2B%5E",
+          "hash": "#A%3D%5Cpi%20r%5E2%2B(x)%2B%5E",
+          "decoded": "A=\\pi r^2+(x)+^",
+          "decodeError": null,
+          "value": "A=\\pi r^2+(x)+^",
+          "selection": [
+            15,
+            15
+          ],
+          "previewText": "A=\\pi r^2+(x)+^",
+          "previewClass": "",
+          "hasKatex": false,
+          "hasError": true,
+          "errorTitle": "ParseError: KaTeX parse error: Expected group after '^' at position 15: A=\\pi r^2+(x)+^̲",
+          "errorColor": "rgb(204, 0, 0)",
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": null,
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 490,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 150,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "restoredMs": 450,
+        "restored": {
+          "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2%2B(x)",
+          "hash": "#A%3D%5Cpi%20r%5E2%2B(x)",
+          "decoded": "A=\\pi r^2+(x)",
+          "decodeError": null,
+          "value": "A=\\pi r^2+(x)",
+          "selection": [
+            13,
+            13
+          ],
+          "previewText": "A=πr2+(x)A=\\pi r^2+(x)A=πr2+(x)",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "backspace-at-end-deletes-one",
+      "ok": true,
+      "ms": 203,
+      "detail": {
+        "beforeValue": "A=\\pi r^2+(x)",
+        "beforeSelection": [
+          13,
+          13
+        ],
+        "afterValue": "A=\\pi r^2+(x",
+        "afterSelection": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "wrap-selection",
+      "ok": true,
+      "ms": 87,
+      "detail": {
+        "href": "http://127.0.0.1:56371/index.html#A%3D%5Cpi%20r%5E2%2B(x)",
+        "hash": "#A%3D%5Cpi%20r%5E2%2B(x)",
+        "decoded": "A=\\pi r^2+(x)",
+        "decodeError": null,
+        "value": "A=\\pi (r^2)+(x)",
+        "selection": [
+          7,
+          10
+        ],
+        "previewText": "A=πr2+(x)A=\\pi r^2+(x)A=πr2+(x)",
+        "previewClass": "",
+        "hasKatex": true,
+        "hasError": false,
+        "errorTitle": null,
+        "errorColor": null,
+        "snippetButtons": 0,
+        "tabs": 0,
+        "mathColor": "rgb(204, 204, 204)",
+        "outputBackground": "rgb(30, 30, 30)",
+        "outputColor": "rgb(204, 204, 204)",
+        "editor": {
+          "top": 93.609375,
+          "height": 508.625,
+          "width": 619.5
+        },
+        "output": {
+          "top": 113.609375,
+          "height": 168.625,
+          "width": 619.5
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "adHeight": 280,
+        "fallbackLink": false,
+        "fallbackHref": null,
+        "historyLength": 2
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "percent-and-reload",
+      "ok": true,
+      "ms": 1033,
+      "detail": {
+        "selected": {
+          "method": "setSelectionRange-fallback",
+          "selection": [
+            0,
+            15,
+            15,
+            "fallback"
+          ]
+        },
+        "syncMs": 334,
+        "beforeReload": {
+          "href": "http://127.0.0.1:56371/index.html#50%5C%25",
+          "hash": "#50%5C%25",
+          "decoded": "50\\%",
+          "decodeError": null,
+          "value": "50\\%",
+          "selection": [
+            4,
+            4
+          ],
+          "previewText": "50%50\\%50%",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 506.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 166.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "afterReload": {
+          "href": "http://127.0.0.1:56371/index.html#50%5C%25",
+          "hash": "#50%5C%25",
+          "decoded": "50\\%",
+          "decodeError": null,
+          "value": "50\\%",
+          "selection": [
+            4,
+            4
+          ],
+          "previewText": "50%50\\%50%",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 506.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 166.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "escaped-dollar-share",
+      "ok": true,
+      "ms": 1641,
+      "detail": {
+        "selected": {
+          "method": "setSelectionRange-fallback",
+          "selection": [
+            0,
+            4,
+            4,
+            "fallback"
+          ]
+        },
+        "syncMs": 324,
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html#%24x%5C%24%24",
+          "hash": "#%24x%5C%24%24",
+          "decoded": "$x\\$$",
+          "decodeError": null,
+          "value": "$x\\$$",
+          "selection": [
+            5,
+            5
+          ],
+          "previewText": "x$x\\$x$",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "reopened": {
+          "href": "http://127.0.0.1:56371/index.html#%24x%5C%24%24",
+          "hash": "#%24x%5C%24%24",
+          "decoded": "$x\\$$",
+          "decodeError": null,
+          "value": "$x\\$$",
+          "selection": [
+            5,
+            5
+          ],
+          "previewText": "x$x\\$x$",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "compose",
+      "name": "wide-formula-scroll",
+      "ok": true,
+      "ms": 363,
+      "detail": {
+        "formulaLength": 185,
+        "metrics": {
+          "editorLeft": 0,
+          "editorRight": 619.5,
+          "editorTop": 93.609375,
+          "outputClientWidth": 618,
+          "outputScrollWidth": 618,
+          "scrollLeft": 0,
+          "mathRight": 962.71875,
+          "outputRight": 1260,
+          "pageScrollWidth": 1280,
+          "innerWidth": 1280
+        },
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html#%24x%5C%24%24",
+          "hash": "#%24x%5C%24%24",
+          "decoded": "$x\\$$",
+          "decodeError": null,
+          "value": "\\text{START} + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + a + \\text{END}",
+          "selection": [
+            185,
+            185
+          ],
+          "previewText": "x$x\\$x$",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "share",
+      "name": "open-shared-formula",
+      "ok": true,
+      "ms": 519,
+      "detail": {
+        "formula": "E=mc^2",
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html#E%3Dmc%5E2",
+          "hash": "#E%3Dmc%5E2",
+          "decoded": "E=mc^2",
+          "decodeError": null,
+          "value": "E=mc^2",
+          "selection": [
+            6,
+            6
+          ],
+          "previewText": "E=mc2E=mc^2E=mc2",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 3
+        }
+      }
+    },
+    {
+      "journey": "share",
+      "name": "edit-shared-and-reopen",
+      "ok": true,
+      "ms": 1155,
+      "detail": {
+        "edited": {
+          "href": "http://127.0.0.1:56371/index.html#E%3Dmc%5E2%2B1",
+          "hash": "#E%3Dmc%5E2%2B1",
+          "decoded": "E=mc^2+1",
+          "decodeError": null,
+          "value": "E=mc^2+1",
+          "selection": [
+            8,
+            8
+          ],
+          "previewText": "E=mc2+1E=mc^2+1E=mc2+1",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 3
+        },
+        "reopened": {
+          "href": "http://127.0.0.1:56371/index.html#E%3Dmc%5E2%2B1",
+          "hash": "#E%3Dmc%5E2%2B1",
+          "decoded": "E=mc^2+1",
+          "decodeError": null,
+          "value": "E=mc^2+1",
+          "selection": [
+            8,
+            8
+          ],
+          "previewText": "E=mc2+1E=mc^2+1E=mc2+1",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    },
+    {
+      "journey": "share",
+      "name": "malformed-fresh-document",
+      "ok": true,
+      "ms": 998,
+      "detail": {
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html#%ZZ",
+          "hash": "#%ZZ",
+          "decoded": null,
+          "decodeError": "URIError: URI malformed",
+          "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+          "selection": [
+            0,
+            0
+          ],
+          "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 531.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 191.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "newPageErrors": []
+      }
+    },
+    {
+      "journey": "share",
+      "name": "bare-hash-keeps-default",
+      "ok": true,
+      "ms": 543,
+      "detail": {
+        "href": "http://127.0.0.1:56371/index.html#",
+        "hash": "",
+        "decoded": "",
+        "decodeError": null,
+        "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+        "selection": [
+          0,
+          0
+        ],
+        "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+        "previewClass": "",
+        "hasKatex": true,
+        "hasError": false,
+        "errorTitle": null,
+        "errorColor": null,
+        "snippetButtons": 0,
+        "tabs": 0,
+        "mathColor": "rgb(204, 204, 204)",
+        "outputBackground": "rgb(30, 30, 30)",
+        "outputColor": "rgb(204, 204, 204)",
+        "editor": {
+          "top": 93.609375,
+          "height": 531.625,
+          "width": 619.5
+        },
+        "output": {
+          "top": 113.609375,
+          "height": 191.625,
+          "width": 619.5
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "adHeight": 280,
+        "fallbackLink": false,
+        "fallbackHref": null,
+        "historyLength": 2
+      }
+    },
+    {
+      "journey": "share",
+      "name": "clear-editor-then-reload",
+      "ok": true,
+      "ms": 1981,
+      "detail": {
+        "cleared": {
+          "href": "http://127.0.0.1:56371/index.html#",
+          "hash": "",
+          "decoded": "",
+          "decodeError": null,
+          "value": "",
+          "selection": [
+            0,
+            0
+          ],
+          "previewText": "",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 490,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 150,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 4
+        },
+        "reloaded": {
+          "href": "http://127.0.0.1:56371/index.html#",
+          "hash": "",
+          "decoded": "",
+          "decodeError": null,
+          "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+          "selection": [
+            0,
+            0
+          ],
+          "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 531.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 191.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 4
+        }
+      }
+    },
+    {
+      "journey": "share",
+      "name": "unicode-and-spaces-roundtrip",
+      "ok": true,
+      "ms": 1043,
+      "detail": {
+        "href": "http://127.0.0.1:56371/index.html#%5Calpha%20%2B%20%5Cbeta%20%3D%20caf%C3%A9",
+        "hash": "#%5Calpha%20%2B%20%5Cbeta%20%3D%20caf%C3%A9",
+        "decoded": "\\alpha + \\beta = café",
+        "decodeError": null,
+        "value": "\\alpha + \\beta = café",
+        "selection": [
+          21,
+          21
+        ],
+        "previewText": "α+β=cafeˊ\\alpha + \\beta = caféα+β=cafeˊ",
+        "previewClass": "",
+        "hasKatex": true,
+        "hasError": false,
+        "errorTitle": null,
+        "errorColor": null,
+        "snippetButtons": 0,
+        "tabs": 0,
+        "mathColor": "rgb(204, 204, 204)",
+        "outputBackground": "rgb(30, 30, 30)",
+        "outputColor": "rgb(204, 204, 204)",
+        "editor": {
+          "top": 93.609375,
+          "height": 508.625,
+          "width": 619.5
+        },
+        "output": {
+          "top": 113.609375,
+          "height": 168.625,
+          "width": 619.5
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "adHeight": 280,
+        "fallbackLink": false,
+        "fallbackHref": null,
+        "historyLength": 2
+      }
+    },
+    {
+      "journey": "share",
+      "name": "hashchange-back-forward",
+      "ok": true,
+      "ms": 1960,
+      "detail": {
+        "first": {
+          "href": "http://127.0.0.1:56371/index.html#a%2Bb",
+          "hash": "#a%2Bb",
+          "decoded": "a+b",
+          "decodeError": null,
+          "value": "a+b",
+          "selection": [
+            3,
+            3
+          ],
+          "previewText": "a+ba+ba+b",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 6
+        },
+        "second": {
+          "href": "http://127.0.0.1:56371/index.html#c%2Bd",
+          "hash": "#c%2Bd",
+          "decoded": "c+d",
+          "decodeError": null,
+          "value": "c+d",
+          "selection": [
+            3,
+            3
+          ],
+          "previewText": "c+dc+dc+d",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 7
+        },
+        "back": {
+          "href": "http://127.0.0.1:56371/index.html#a%2Bb",
+          "hash": "#a%2Bb",
+          "decoded": "a+b",
+          "decodeError": null,
+          "value": "a+b",
+          "selection": [
+            3,
+            3
+          ],
+          "previewText": "a+ba+ba+b",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 7
+        },
+        "forward": {
+          "href": "http://127.0.0.1:56371/index.html#c%2Bd",
+          "hash": "#c%2Bd",
+          "decoded": "c+d",
+          "decodeError": null,
+          "value": "c+d",
+          "selection": [
+            3,
+            3
+          ],
+          "previewText": "c+dc+dc+d",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 508.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 168.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 7
+        }
+      }
+    },
+    {
+      "journey": "share",
+      "name": "back-leaves-in-one-step",
+      "ok": true,
+      "ms": 1534,
+      "detail": {
+        "editedHref": "http://127.0.0.1:56371/index.html#y%5E2%2Bz",
+        "afterBack": "http://127.0.0.1:56371/start.html",
+        "secondBack": "about:blank"
+      }
+    },
+    {
+      "journey": "share",
+      "name": "delimiter-forms",
+      "ok": true,
+      "ms": 2644,
+      "detail": [
+        {
+          "formula": "$x^2$",
+          "value": "$x^2$",
+          "hasKatex": true,
+          "hasError": false,
+          "previewText": "x2x^2x2",
+          "errorTitle": null
+        },
+        {
+          "formula": "$$x^2$$",
+          "value": "$$x^2$$",
+          "hasKatex": true,
+          "hasError": false,
+          "previewText": "x2x^2x2",
+          "errorTitle": null
+        },
+        {
+          "formula": "\\(x^2\\)",
+          "value": "\\(x^2\\)",
+          "hasKatex": true,
+          "hasError": false,
+          "previewText": "x2x^2x2",
+          "errorTitle": null
+        },
+        {
+          "formula": "\\[x^2\\]",
+          "value": "\\[x^2\\]",
+          "hasKatex": true,
+          "hasError": false,
+          "previewText": "x2x^2x2",
+          "errorTitle": null
+        }
+      ]
+    },
+    {
+      "journey": "large-preview",
+      "name": "over-limit-replaces-stale-preview",
+      "ok": true,
+      "ms": 1048,
+      "detail": {
+        "selected": {
+          "method": "setSelectionRange-fallback",
+          "selection": [
+            0,
+            30,
+            30,
+            "fallback"
+          ]
+        },
+        "insertMs": 536,
+        "messageMs": 364,
+        "hashMs": 2,
+        "beforeHadKatex": true,
+        "previewText": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.",
+        "previewClass": "preview-too-large",
+        "valueLength": 10001,
+        "decodedLength": 10001,
+        "hashMatches": true,
+        "hasKatex": false,
+        "readmeMessage": "Formula too large to preview live (10001 characters, limit 10,000). Shorten the formula to preview it.",
+        "matchesReadme": false,
+        "arrowMs": 2,
+        "afterArrowValueLength": 10001,
+        "afterArrowPreview": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it."
+      }
+    },
+    {
+      "journey": "large-preview",
+      "name": "shorten-resumes-preview",
+      "ok": true,
+      "ms": 577,
+      "detail": {
+        "resumeMs": 496,
+        "valueLength": 10000,
+        "hasKatex": true,
+        "hasError": false,
+        "previewStart": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "hashMatches": true
+      }
+    },
+    {
+      "journey": "large-preview",
+      "name": "exact-limit-fresh-load",
+      "ok": true,
+      "ms": 332,
+      "detail": {
+        "ms": 311,
+        "hasKatex": true,
+        "hasError": false,
+        "previewClass": "",
+        "valueLength": 10000
+      }
+    },
+    {
+      "journey": "large-preview",
+      "name": "delimiter-boundary",
+      "ok": true,
+      "ms": 1673,
+      "detail": [
+        {
+          "name": "dollars-formatted-10000",
+          "expect": "rendered",
+          "ms": 470,
+          "rawLength": 10002,
+          "valueLength": 10002,
+          "hasKatex": true,
+          "hasError": false,
+          "previewText": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "previewClass": "",
+          "hashMatches": true
+        },
+        {
+          "name": "dollars-formatted-10001",
+          "expect": "too-large",
+          "ms": 323,
+          "rawLength": 10003,
+          "valueLength": 10003,
+          "hasKatex": false,
+          "hasError": false,
+          "previewText": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.",
+          "previewClass": "preview-too-large",
+          "hashMatches": true
+        },
+        {
+          "name": "display-dollars-formatted-10000",
+          "expect": "rendered",
+          "ms": 422,
+          "rawLength": 10004,
+          "valueLength": 10004,
+          "hasKatex": true,
+          "hasError": false,
+          "previewText": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "previewClass": "",
+          "hashMatches": true
+        },
+        {
+          "name": "raw-10001-unstripped",
+          "expect": "too-large",
+          "ms": 307,
+          "rawLength": 10001,
+          "valueLength": 10001,
+          "hasKatex": false,
+          "hasError": false,
+          "previewText": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.",
+          "previewClass": "preview-too-large",
+          "hashMatches": true
+        }
+      ]
+    },
+    {
+      "journey": "large-preview",
+      "name": "reload-too-large-share",
+      "ok": true,
+      "ms": 850,
+      "detail": {
+        "firstText": "Formula too large to preview live (10050 characters, limit 10000). Shorten the formula to preview it.",
+        "secondText": "Formula too large to preview live (10050 characters, limit 10000). Shorten the formula to preview it.",
+        "secondLength": 10050,
+        "hashMatches": true,
+        "hasKatex": false
+      }
+    },
+    {
+      "journey": "large-preview",
+      "name": "deep-nesting-does-not-break-sync",
+      "ok": true,
+      "ms": 1467,
+      "detail": {
+        "ms": 962,
+        "respondMs": 0,
+        "recoverMs": 494,
+        "hasError": true,
+        "hasKatex": false,
+        "previewStart": "{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{",
+        "pageErrorCount": 0
+      }
+    },
+    {
+      "journey": "compose-mobile",
+      "name": "phone-default-and-edit",
+      "ok": true,
+      "ms": 1828,
+      "detail": {
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html",
+          "hash": "",
+          "decoded": "",
+          "decodeError": null,
+          "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+          "selection": [
+            0,
+            0
+          ],
+          "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 265,
+            "width": 375
+          },
+          "output": {
+            "top": 379.609375,
+            "height": 191.625,
+            "width": 335
+          },
+          "viewport": {
+            "width": 375,
+            "height": 667
+          },
+          "adHeight": 266,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "selected": {
+          "method": "setSelectionRange-fallback",
+          "selection": [
+            0,
+            30,
+            30,
+            "fallback"
+          ]
+        },
+        "syncMs": 409,
+        "edited": {
+          "href": "http://127.0.0.1:56371/index.html#E%3Dmc%5E2",
+          "hash": "#E%3Dmc%5E2",
+          "decoded": "E=mc^2",
+          "decodeError": null,
+          "value": "E=mc^2",
+          "selection": [
+            6,
+            6
+          ],
+          "previewText": "E=mc2E=mc^2E=mc2",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 265,
+            "width": 375
+          },
+          "output": {
+            "top": 379.609375,
+            "height": 168.625,
+            "width": 335
+          },
+          "viewport": {
+            "width": 375,
+            "height": 667
+          },
+          "adHeight": 266,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "layout": {
+          "editorHeight": 265,
+          "editorTop": 93.609375,
+          "editorBottom": 358.609375,
+          "outputTop": 379.609375,
+          "outputHeight": 168.625,
+          "headerBottom": 93.609375,
+          "innerHeight": 667,
+          "editorVisible": true,
+          "outputVisible": true
+        }
+      }
+    },
+    {
+      "journey": "compose-dark",
+      "name": "dark-mode-readable",
+      "ok": true,
+      "ms": 771,
+      "detail": {
+        "snap": {
+          "href": "http://127.0.0.1:56371/index.html",
+          "hash": "",
+          "decoded": "",
+          "decodeError": null,
+          "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+          "selection": [
+            0,
+            0
+          ],
+          "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 531.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 191.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        },
+        "colors": {
+          "href": "http://127.0.0.1:56371/index.html",
+          "hash": "",
+          "decoded": "",
+          "decodeError": null,
+          "value": "\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+          "selection": [
+            0,
+            0
+          ],
+          "previewText": "−b±b2−4ac2a\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}2a−b±b2−4ac​​",
+          "previewClass": "",
+          "hasKatex": true,
+          "hasError": false,
+          "errorTitle": null,
+          "errorColor": null,
+          "snippetButtons": 0,
+          "tabs": 0,
+          "mathColor": "rgb(204, 204, 204)",
+          "outputBackground": "rgb(30, 30, 30)",
+          "outputColor": "rgb(204, 204, 204)",
+          "editor": {
+            "top": 93.609375,
+            "height": 531.625,
+            "width": 619.5
+          },
+          "output": {
+            "top": 113.609375,
+            "height": 191.625,
+            "width": 619.5
+          },
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "adHeight": 280,
+          "fallbackLink": false,
+          "fallbackHref": null,
+          "historyLength": 2
+        }
+      }
+    }
+  ],
+  "pageErrors": [],
+  "consoleLog": [
+    {
+      "label": "1280x800",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "requestFailures": [],
+  "requestFailureCount": 0
+}
