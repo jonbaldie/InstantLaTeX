@@ -381,7 +381,7 @@ describe('editor synchronization', () => {
 
         expect(activeHarness.mathsEditor.value).toBe(oversized);
         expect(activeHarness.output.textContent).toBe(
-            'Formula too large to preview live (12000 characters, limit 10000). Shorten the formula to preview it.');
+            'Formula too large to preview live (12000 characters, limit 10,000). Shorten the formula to preview it.');
         expect(activeHarness.location.hash).toBe(`#${encodeURIComponent(oversized)}`);
         // Still responsive: user can select-all and clear without a freeze/render.
         activeHarness.mathsEditor.value = '';
@@ -399,7 +399,7 @@ describe('editor synchronization', () => {
         activeHarness.dispatchHashchange(encodeURIComponent(oversized));
 
         expect(activeHarness.mathsEditor.value).toBe(oversized);
-        expect(activeHarness.output.textContent).toMatch(/too large to preview live \(10001 characters, limit 10000\)/);
+        expect(activeHarness.output.textContent).toMatch(/too large to preview live \(10001 characters, limit 10,000\)/);
 
         // Recovery via a normal-sized hash, and via editing below the limit.
         activeHarness.dispatchHashchange(encodeURIComponent('x^2'));
