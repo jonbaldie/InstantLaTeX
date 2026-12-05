@@ -1,0 +1,31 @@
+{
+  "total": 28,
+  "interesting": [
+    {
+      "status": 400,
+      "url": "https://pagead2.googlesyndication.com/pagead/ads?client=ca-pub-1951638101090762&output=html&h=280&slotname=9262527731&adk=287668875&adf=2699838362&pi=t.ma~as.9262527731&abgtt=12&w=380&fwrn=4&fwrnh=100&lmt=1796437236&rafmt=1&format=380x280&url=http%3A%2F%2F127.0.0.1%3A58371%2Findex.html&fwr=0&rpe=1&resp_fmts=3&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJtYWNPUyIsIjI2LjYuMiIsImFybSIsIiIsIjE1OC4wLjgxMjcuMTA4IixudWxsLDAsbnVsbCwiNjQiLFtbIkNocm9taXVtIiwiMTU4LjAuODEyNy4xMDgiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjEwOCJdXSwwXQ..&dt=1796437236590&bpp=3&bdt=297&idt=137&shv=r20261203&mjsv=m202612010201&ptt=9&saldr=aa&abxe=1&eoidce=1&correlator=2980164853071&frm=20&pv=2&u_tz=0&u_his=2&u_h=600&u_w=800&u_ah=600&u_aw=800&u_cd=24&u_sd=1&dmc=16&adx=401&ady=325&biw=800&bih=600&scr_x=0&scr_y=0&eid=95411884%2C122882359&oid=2&pvsid=6125699466841881&tmod=1397076212&uas=0&nvt=1&fc=896&brdim=22%2C22%2C22%2C22%2C800%2C0%2C756%2C556%2C800%2C600&vis=1&rsz=%7C%7CoEe%7C&abl=CS&pfx=0&fu=128&bc=31&bz=0.95&ifi=1&uci=a!1&fsb=1&dtd=149"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:58371/favicon.ico"
+    }
+  ],
+  "katex": [
+    {
+      "status": 200,
+      "url": "https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+    },
+    {
+      "status": 200,
+      "url": "https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+    },
+    {
+      "status": 200,
+      "url": "https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/fonts/KaTeX_Math-Italic.woff2"
+    },
+    {
+      "status": 200,
+      "url": "https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/fonts/KaTeX_Main-Regular.woff2"
+    }
+  ]
+}

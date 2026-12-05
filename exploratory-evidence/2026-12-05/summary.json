@@ -1,0 +1,291 @@
+{
+  "commit": "534b95236d21230861fb805a84044fc2f1938c2a",
+  "version": "2.0.1",
+  "started": "2026-12-05T02:13:07.303Z",
+  "finished": "2026-12-05T02:13:37.946Z",
+  "chrome": "158.0.8127.108",
+  "node": "v26.13.1",
+  "pageErrors": [],
+  "requestFailureCount": 0,
+  "consoleLog": [
+    {
+      "label": "1280x800",
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "steps": [
+    {
+      "journey": "compose",
+      "name": "open-default",
+      "ok": true,
+      "ms": 1104
+    },
+    {
+      "journey": "compose",
+      "name": "replace-with-circle-formula",
+      "ok": true,
+      "ms": 1036
+    },
+    {
+      "journey": "compose",
+      "name": "autopair-parentheses",
+      "ok": true,
+      "ms": 785
+    },
+    {
+      "journey": "compose",
+      "name": "correct-invalid-exponent",
+      "ok": true,
+      "ms": 1462
+    },
+    {
+      "journey": "compose",
+      "name": "backspace-at-end-deletes-one",
+      "ok": true,
+      "ms": 203
+    },
+    {
+      "journey": "compose",
+      "name": "wrap-selection",
+      "ok": true,
+      "ms": 87
+    },
+    {
+      "journey": "compose",
+      "name": "percent-and-reload",
+      "ok": true,
+      "ms": 1033
+    },
+    {
+      "journey": "compose",
+      "name": "escaped-dollar-share",
+      "ok": true,
+      "ms": 1641
+    },
+    {
+      "journey": "compose",
+      "name": "wide-formula-scroll",
+      "ok": true,
+      "ms": 363
+    },
+    {
+      "journey": "share",
+      "name": "open-shared-formula",
+      "ok": true,
+      "ms": 519
+    },
+    {
+      "journey": "share",
+      "name": "edit-shared-and-reopen",
+      "ok": true,
+      "ms": 1155
+    },
+    {
+      "journey": "share",
+      "name": "malformed-fresh-document",
+      "ok": true,
+      "ms": 998
+    },
+    {
+      "journey": "share",
+      "name": "bare-hash-keeps-default",
+      "ok": true,
+      "ms": 543
+    },
+    {
+      "journey": "share",
+      "name": "clear-editor-then-reload",
+      "ok": true,
+      "ms": 1981
+    },
+    {
+      "journey": "share",
+      "name": "unicode-and-spaces-roundtrip",
+      "ok": true,
+      "ms": 1043
+    },
+    {
+      "journey": "share",
+      "name": "hashchange-back-forward",
+      "ok": true,
+      "ms": 1960
+    },
+    {
+      "journey": "share",
+      "name": "back-leaves-in-one-step",
+      "ok": true,
+      "ms": 1534
+    },
+    {
+      "journey": "share",
+      "name": "delimiter-forms",
+      "ok": true,
+      "ms": 2644
+    },
+    {
+      "journey": "large-preview",
+      "name": "over-limit-replaces-stale-preview",
+      "ok": true,
+      "ms": 1048
+    },
+    {
+      "journey": "large-preview",
+      "name": "shorten-resumes-preview",
+      "ok": true,
+      "ms": 577
+    },
+    {
+      "journey": "large-preview",
+      "name": "exact-limit-fresh-load",
+      "ok": true,
+      "ms": 332
+    },
+    {
+      "journey": "large-preview",
+      "name": "delimiter-boundary",
+      "ok": true,
+      "ms": 1673
+    },
+    {
+      "journey": "large-preview",
+      "name": "reload-too-large-share",
+      "ok": true,
+      "ms": 850
+    },
+    {
+      "journey": "large-preview",
+      "name": "deep-nesting-does-not-break-sync",
+      "ok": true,
+      "ms": 1467
+    },
+    {
+      "journey": "compose-mobile",
+      "name": "phone-default-and-edit",
+      "ok": true,
+      "ms": 1828
+    },
+    {
+      "journey": "compose-dark",
+      "name": "dark-mode-readable",
+      "ok": true,
+      "ms": 771
+    }
+  ],
+  "replay": [
+    {
+      "label": "r1",
+      "colorScheme": "system",
+      "wideMs": 366,
+      "widePreviewHasEnd": true,
+      "wideHashMatches": true,
+      "overflow": {
+        "editorLeft": 0,
+        "editorRight": 619.5,
+        "editorTop": 93.609375,
+        "pageScrollWidth": 1280,
+        "innerWidth": 1280,
+        "clientWidth": 618,
+        "scrollWidth": 1848,
+        "scrollLeft": 1230,
+        "startLeft": 671.5,
+        "outputLeft": 640.5,
+        "endRight": 1229.375,
+        "outputRight": 1260,
+        "startVisible": true,
+        "endVisible": true,
+        "overflows": true
+      },
+      "message": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.",
+      "messageMatchesReadme": false,
+      "newlineReloaded": "a\nb",
+      "afterRace": {
+        "value": "from-hash",
+        "decoded": "from-hash"
+      },
+      "colors": {
+        "math": "rgb(204, 204, 204)",
+        "output": "rgb(30, 30, 30)",
+        "editor": "rgb(212, 212, 212)",
+        "editorBg": "rgb(30, 30, 30)"
+      },
+      "pageErrors": []
+    },
+    {
+      "label": "r2",
+      "colorScheme": "light",
+      "wideMs": 374,
+      "widePreviewHasEnd": true,
+      "wideHashMatches": true,
+      "overflow": {
+        "editorLeft": 0,
+        "editorRight": 619.5,
+        "editorTop": 93.609375,
+        "pageScrollWidth": 1280,
+        "innerWidth": 1280,
+        "clientWidth": 618,
+        "scrollWidth": 1848,
+        "scrollLeft": 1230,
+        "startLeft": 671.5,
+        "outputLeft": 640.5,
+        "endRight": 1229.375,
+        "outputRight": 1260,
+        "startVisible": true,
+        "endVisible": true,
+        "overflows": true
+      },
+      "message": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.",
+      "messageMatchesReadme": false,
+      "newlineReloaded": "a\nb",
+      "afterRace": {
+        "value": "from-hash",
+        "decoded": "from-hash"
+      },
+      "colors": {
+        "math": "rgb(51, 51, 51)",
+        "output": "rgb(255, 255, 255)",
+        "editor": "rgb(26, 26, 26)",
+        "editorBg": "rgb(255, 255, 255)"
+      },
+      "pageErrors": []
+    },
+    {
+      "label": "r3",
+      "colorScheme": "dark",
+      "wideMs": 374,
+      "widePreviewHasEnd": true,
+      "wideHashMatches": true,
+      "overflow": {
+        "editorLeft": 0,
+        "editorRight": 619.5,
+        "editorTop": 93.609375,
+        "pageScrollWidth": 1280,
+        "innerWidth": 1280,
+        "clientWidth": 618,
+        "scrollWidth": 1848,
+        "scrollLeft": 1230,
+        "startLeft": 671.5,
+        "outputLeft": 640.5,
+        "endRight": 1229.375,
+        "outputRight": 1260,
+        "startVisible": true,
+        "endVisible": true,
+        "overflows": true
+      },
+      "message": "Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.",
+      "messageMatchesReadme": false,
+      "newlineReloaded": "a\nb",
+      "afterRace": {
+        "value": "from-hash",
+        "decoded": "from-hash"
+      },
+      "colors": {
+        "math": "rgb(204, 204, 204)",
+        "output": "rgb(30, 30, 30)",
+        "editor": "rgb(212, 212, 212)",
+        "editorBg": "rgb(30, 30, 30)"
+      },
+      "pageErrors": []
+    }
+  ]
+}
