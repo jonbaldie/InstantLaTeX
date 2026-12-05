@@ -196,7 +196,7 @@ describe('MathRenderer', () => {
             expect(result).toEqual({ status: 'too-large', tex: 'a'.repeat(10001) });
             expect(engine.render).toHaveBeenCalledTimes(1);
             expect(node.textContent).toBe(
-                'Formula too large to preview live (10001 characters, limit 10000). Shorten the formula to preview it.');
+                'Formula too large to preview live (10001 characters, limit 10,000). Shorten the formula to preview it.');
             expect(node.querySelector('.katex-display')).toBeNull();
         });
 
@@ -211,7 +211,7 @@ describe('MathRenderer', () => {
             expect(result.status).toBe('too-large');
             expect(engine.render).not.toHaveBeenCalled();
             expect(node.innerHTML).not.toContain('stale');
-            expect(node.textContent).toMatch(/too large to preview live \(98000 characters, limit 10000\)/);
+            expect(node.textContent).toMatch(/too large to preview live \(98000 characters, limit 10,000\)/);
         });
 
         it('shows too-large even when no engine is available', () => {

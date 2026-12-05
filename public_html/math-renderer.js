@@ -136,8 +136,10 @@
     const MAX_LIVE_PREVIEW_LENGTH = 10000;
 
     function tooLargeMessage(tex) {
+        // Pin the locale so the limit renders as the documented grouped
+        // form (10,000) regardless of the viewer's regional settings.
         return 'Formula too large to preview live (' + tex.length +
-            ' characters, limit ' + MAX_LIVE_PREVIEW_LENGTH +
+            ' characters, limit ' + MAX_LIVE_PREVIEW_LENGTH.toLocaleString('en-US') +
             '). Shorten the formula to preview it.';
     }
 
