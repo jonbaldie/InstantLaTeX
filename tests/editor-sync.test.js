@@ -39,6 +39,9 @@ function createBrowserHarness(initialHash = '', initialEditorValue = 'x') {
     mathsEditor.value = initialEditorValue;
     mathsEditor.selectionStart = 0;
     mathsEditor.selectionEnd = 0;
+    mathsEditor.focus = jest.fn();
+    const snippetButton = new FakeEventTarget();
+    snippetButton.getAttribute = name => name === 'data-math' ? '\\frac{1}{2}' : null;
 
     const normalizeHash = value => {
         if (!value) {
@@ -84,7 +87,7 @@ function createBrowserHarness(initialHash = '', initialEditorValue = 'x') {
     }];
     document.getElementById = id => id === 'maths-editor' ? mathsEditor : null;
     document.querySelector = selector => selector === '#math-output p' ? output : null;
-    document.querySelectorAll = () => [];
+    document.querySelectorAll = selector => selector === '.pre-made' ? [snippetButton] : [];
 
     const windowListeners = new Map();
     const addWindowEventListener = jest.fn((type, listener) => {
@@ -113,6 +116,7 @@ function createBrowserHarness(initialHash = '', initialEditorValue = 'x') {
 
     return {
         mathsEditor,
+        snippetButton,
         output,
         history,
         parent: global.parent,
@@ -293,6 +297,22 @@ describe('editor synchronization', () => {
         jest.advanceTimersByTime(1);
         expect(activeHarness.output.textContent).toBe('$$x+y$$');
         expect(activeHarness.location.hash).toBe(`#${encodeURIComponent('x+y')}`);
+    });
+
+    it('updates the share link immediately when a snippet is inserted', () => {
+        activeHarness = createBrowserHarness('#x');
+        const { mathsEditor, snippetButton, output, location, history } = activeHarness;
+        mathsEditor.setSelectionRange(1, 1);
+        snippetButton.dispatchEvent({ type: 'click', preventDefault: jest.fn() });
+
+        const formula = 'x\\frac{1}{2}';
+        expect(mathsEditor.value).toBe(formula);
+        expect(output.textContent).toBe('$$' + formula + '$$');
+        expect(location.hash).toBe('#' + encodeURIComponent(formula));
+
+        mathsEditor.dispatchEvent({ type: 'mouseup' });
+        jest.advanceTimersByTime(300);
+        expect(history.replaceState).toHaveBeenCalledTimes(1);
     });
 
     it('replaces the URL hash without adding a history entry', () => {

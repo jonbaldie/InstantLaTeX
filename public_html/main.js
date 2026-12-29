@@ -54,35 +54,38 @@ if (typeof window !== 'undefined') {
             lastProcessedValue = mathsEditor.value;
         };
 
+        const syncEditor = () => {
+            UpdateMath(mathsEditor.value);
+            lastProcessedValue = mathsEditor.value;
+            let encodedHash;
+            try {
+                encodedHash = `#${encodeURIComponent(mathsEditor.value)}`;
+            } catch (err) {
+                // Skip the hash write when the value cannot be encoded,
+                // e.g. unpaired UTF-16 surrogates. The preview already updated.
+                return;
+            }
+            try {
+                if (window.history && typeof window.history.replaceState === 'function') {
+                    window.history.replaceState(null, '', encodedHash);
+                    return;
+                }
+            } catch (err) {
+            }
+
+            try {
+                if (window.location && typeof window.location.replace === 'function') {
+                    window.location.replace(encodedHash);
+                }
+            } catch (err) {
+            }
+        };
+
         const updateHandler = () => {
             clearTimeout(debounceTimer);
             debounceTimer = setTimeout(() => {
-                if (mathsEditor.value === lastProcessedValue) {
-                    return;
-                }
-                UpdateMath(mathsEditor.value);
-                lastProcessedValue = mathsEditor.value;
-                let encodedHash;
-                try {
-                    encodedHash = `#${encodeURIComponent(mathsEditor.value)}`;
-                } catch (err) {
-                    // Skip the hash write when the value cannot be encoded,
-                    // e.g. unpaired UTF-16 surrogates. The preview already updated.
-                    return;
-                }
-                try {
-                    if (window.history && typeof window.history.replaceState === 'function') {
-                        window.history.replaceState(null, '', encodedHash);
-                        return;
-                    }
-                } catch (err) {
-                }
-
-                try {
-                    if (window.location && typeof window.location.replace === 'function') {
-                        window.location.replace(encodedHash);
-                    }
-                } catch (err) {
+                if (mathsEditor.value !== lastProcessedValue) {
+                    syncEditor();
                 }
             }, 300);
         };
@@ -121,8 +124,8 @@ if (typeof window !== 'undefined') {
                 mathsEditor.value = val.slice(0, start) + str + val.slice(end);
                 mathsEditor.selectionStart = mathsEditor.selectionEnd = start + str.length;
                 mathsEditor.focus();
-                UpdateMath(mathsEditor.value);
-                lastProcessedValue = mathsEditor.value;
+                clearTimeout(debounceTimer);
+                syncEditor();
             });
         });
 
